@@ -4,7 +4,7 @@
 manuscript items it covers, the result files behind them, the code, and the
 commit and pull request that carry them. Source paths are relative to
 **alex-rl-experiments**; every source listed here is on its `main` (checked at
-`fa3a300a`).
+`508d703e`).
 
 ## Activation steering: Belief-Quotient Ladder
 
@@ -160,7 +160,7 @@ size, and SHA-256 before loading.
 ### Which result files the manuscript uses
 
 Four sets of result files feed the manuscript. All are on `main` of
-`alex-rl-experiments` (state checked at `origin/main` = `fa3a300a`).
+`alex-rl-experiments` (state checked at `origin/main` = `508d703e`).
 
 | Manuscript item | Result files | Code | Where it lives |
 | --- | --- | --- | --- |

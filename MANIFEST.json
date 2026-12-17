@@ -1,5 +1,5 @@
 {
- "deep_beliefs_revision": "66bfd1c20215a3f82df1ee04f64e1750af443bd9",
+ "deep_beliefs_revision": "29662b024ed580eb0f8408a97852d0b0fba0904d",
  "excluded_tests": {
   "tests/test_nuisance_within_class.py": "covers an earlier within-class analysis whose source runs are not in this release",
   "tests/test_rocksample_belief_steering_continuation.py": "reads reports of an earlier probe-direction study that is not in this release"
@@ -856,7 +856,7 @@
   "paper/experiments/Passive Token Prediction/README.md": "fb1dcec5c90889462345ba8858d35a04da8126d49cc16029269a7ce55a138701",
   "paper/experiments/Passive Token Prediction/figure_summary.json": "9558032a7798d1953522ea5307c742f217ba54d1b91dfa505699149237e7942a",
   "paper/experiments/README.md": "23b8c19961b9288d2c2b7e5b353b23c734faac37e00f4a79a4e336bc81bc4c9b",
-  "paper/experiments/causal_interventions/README.md": "841125b578891364d9ef98c2ac91d97a1c18858008a8e66ad4d0cc137e8502a1",
+  "paper/experiments/causal_interventions/README.md": "fd959ebb8caa00634f91f098ffe0b71e71facd697b0576e95707e19af8b10f99",
   "paper/experiments/persistent_nuisance_eps02/b2_checkpoint_audit.json": "3c5052bc35311880f18b7f81519beb2f253e9e98521f51684a904d87f20ac9c1",
   "paper/experiments/persistent_nuisance_eps02/campaign_validation.json": "f4b67971050fc0298cd12caa1f64bb3f7329a3c6e1e8dc109211db61b517f1bb",
   "paper/experiments/persistent_nuisance_eps02/coarse_comparison.json": "40f6ecfa2c7291761356b465f6e91d9f46901e21d87144456b79250b60dd65ab",
@@ -891,7 +891,7 @@
   "paper/experiments/rocksample_PPO/README.md": "31e24cd787f2503ce0a1e2f6bfa5f60e6c294f5d4314df448a2ce16b7aed66fb",
   "paper/experiments/within_class_eps02.md": "b7ddb90576464dc155e8750d649e34f746b8199e817ba1baf546fb52569a6409",
   "paper/figures/belief_quotient_coarse_filter_combined.pdf": "8e7ac05b7c6eb54325bb646f56a4e2d3a3c48adc9728d28956393687e4de1abd",
-  "paper/figures/belief_quotient_coarse_filter_eps02_method.md": "479c4c783b789dfd30931935e0853cbdfb0a56eb2ff7d94360c67417627397b9",
+  "paper/figures/belief_quotient_coarse_filter_eps02_method.md": "2de6137852b03e87aaee72d5035cf2ff40af952612fe3f4f258106f61f33ae3d",
   "paper/figures/belief_quotient_ladder_eps02_geometry_method.md": "887a82fcd5441fa56bbafd6c8c6bbc81e27526a05df25c41b41ad6257c0a23ac",
   "paper/figures/belief_quotient_ladder_probe_geometry_combined_shorter.pdf": "1694ab0be94b074ab760e5830d62cd1d984c47abdf3e6b23cb32e4fee724c548",
   "paper/figures/belief_quotient_projection.png": "d4ce68e9db7aa19b742284260ef76443302587581857b074a5b8e5576e88200c",

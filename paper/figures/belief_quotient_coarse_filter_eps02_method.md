@@ -55,7 +55,7 @@ The 396 × 159.5946807861328 pt size and embedded TrueType fonts are preserved.
 At initialization b error is 0.1513878351 versus c error 0.3115238143;
 b is better in 13/15 seeds. At the final checkpoint these are 0.1018708619
 and 0.0158214382: the order reverses in every seed. The ratio of final
-means is 6.4388 (about 6.5), with minimum per-seed ratio 4.4069. The mean
+means is 6.4388 (about 6.4), with minimum per-seed ratio 4.4069. The mean
 of per-seed ratios is a different statistic, 6.8832. The c error improves
 about twentyfold, versus about 1.5-fold for b; they do not start with
 similar errors.

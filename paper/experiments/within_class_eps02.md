@@ -37,12 +37,11 @@ and for each run the run ID, checkpoint SHA-256 and B2 manifest key.
   `results/ladder_eps02_within_class_scalar_contrasts.json`, written by
   `eps02_scalar_contrasts.py` with the same bootstrap as the stored
   aggregates (PR #270, `e15a1900`). It reproduces the stored full-belief
-  contrast exactly. All means, differences and seed counts agree with the
-  table. Four interval endpoints differ from the printed ones in the third
-  decimal: Reward-State δ lower −0.099 (printed −0.100), Trivial ρ upper
-  +0.069 (+0.068), Trivial δ [+0.019, +0.089] ([+0.018, +0.087]). The
-  differences are the size of bootstrap Monte-Carlo noise; the printed
-  intervals appear to come from a different random stream.
+  contrast exactly, and every entry of the table agrees with it. Four
+  interval endpoints of an earlier draft came from a different random stream
+  and differed in the third decimal; the table now prints this file's
+  values (Reward-State δ lower −0.099, Trivial ρ upper +0.069, Trivial δ
+  [+0.019, +0.089]).
 - Per-class scores (Noop, Tilt X, Tilt Y), the 62-dimensional projection
   (`head_blind`) and the three-logit probe (`logits`): means over the 15
   seeds of `runs[*].{final,matched_init}.metrics.{full_h,head_blind,logits}`.
@@ -50,9 +49,9 @@ and for each run the run ID, checkpoint SHA-256 and B2 manifest key.
 - Controls paragraph: `history_shuffle`, `random_input` and
   `label_permutation` metrics, trained and matched initialization. Over the
   three targets and three conditions the seed averages run from −0.024 to
-  +0.046 and the largest single seed is +0.073, as stated. The statement
-  holds for matched initialization only, and as an upper bound: one Trivial
-  Quotient seed has a shuffled-history δ score of −0.108.
+  +0.046, the largest single seed is +0.073 and the lowest is −0.108 (a
+  Trivial Quotient shuffled-history δ score), as stated. The statement holds
+  for matched initialization, not for own-policy initialization.
 - Continuation to 4 billion steps: the three seed-42 runs of
   `belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11` in the
   same JSON, compared with their seed-42 parents.

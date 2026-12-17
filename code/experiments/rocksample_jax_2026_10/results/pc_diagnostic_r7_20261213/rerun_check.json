@@ -356,6 +356,47 @@
     }
   },
   "purpose": "Inference-only rerun of pc_diagnostic.py compared leaf by leaf with the committed results.json",
+  "remote_artifacts": {
+    "files": {
+      "compare.py": {
+        "sha256": "739a78d6a771712d792158827107d2f248f292c23cef7d6fd71580c89ccee57a",
+        "size_bytes": 2842
+      },
+      "end.txt": {
+        "sha256": "96724529cb9ce65ab7fa917553e149da6d6e16735a6332f57aed7993c37004b8",
+        "size_bytes": 21
+      },
+      "results.json": {
+        "sha256": "0e7527ccb4af76c6bc1c3b7be0afabda474ef3d2539585605313a364d350d08f",
+        "size_bytes": 1150754
+      },
+      "results_repeat.json": {
+        "sha256": "0e7527ccb4af76c6bc1c3b7be0afabda474ef3d2539585605313a364d350d08f",
+        "size_bytes": 1150754
+      },
+      "run.log": {
+        "sha256": "1f4de1714f205fbf778e2e0d070a974420c62aa9c7602d104ba32fa4e50e079e",
+        "size_bytes": 11875
+      },
+      "run_repeat.log": {
+        "sha256": "9f67ee6dcdb679c719fba24afdf1fbea276e4b1c89edc854798999368aa8985c",
+        "size_bytes": 11882
+      },
+      "smoke.json": {
+        "sha256": "1027a6ad5c66e3eaa7d86172e45014c9bd37f50f15035fc9defd24f702adf00f",
+        "size_bytes": 191465
+      },
+      "start.txt": {
+        "sha256": "52bd72e9a07ea68bd6061f028f86dd9b3ae1e69436a3376084444d41760ccf2d",
+        "size_bytes": 21
+      },
+      "write_check.py": {
+        "sha256": "04549e3fd1f68db87a38b6fd31b584283a2abd173525d3114d467843073427d5",
+        "size_bytes": 8815
+      }
+    },
+    "uri": "s3://slop-bucket/experiments/rocksample_jax_2026_10/analysis/pc_diagnostic_rerun_20261216/"
+  },
   "schema": 1,
   "verdict": "not byte-identical; all identity fields, checkpoint hashes and integer counts equal; numeric differences are at float32-noise level (max abs 3.48e-06, 34 of 21252 leaves at or above 1e-6, none at or above 1e-5); the listed manuscript numbers are unchanged at quoted precision",
   "wall_time_seconds": {

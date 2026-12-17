@@ -1,13 +1,13 @@
 {
- "deep_beliefs_revision": "4b49f077369ab96b435d36aada42ca2c48f4fd3e",
+ "deep_beliefs_revision": "66bfd1c20215a3f82df1ee04f64e1750af443bd9",
  "excluded_tests": {
   "tests/test_nuisance_within_class.py": "covers an earlier within-class analysis whose source runs are not in this release",
   "tests/test_rocksample_belief_steering_continuation.py": "reads reports of an earlier probe-direction study that is not in this release"
  },
- "experiments_revision": "fa3a300a901e8b4ee93b51fa9dbbd88c0a55dffa",
+ "experiments_revision": "508d703ebce74bb7ccece13e280e587473cc54bc",
  "files": {
   ".gitignore": "576186a5a6d43c6df7ca7002e0cda1460d48e259e1db1385f47246ae34fa532b",
-  "README.md": "58449ca84b8f0b1a6ebebb4a5632e820c6a4f24af125f4d0129f5cf621d7b93f",
+  "README.md": "2cc7c939b9557621e16a55db1e204bdc2cff427d2edb2a9c1f5a461ff6cd8f79",
   "code/.python-version": "02e735b3dfe1c32833eb550b7ff8ffa17f5f2bc3fa1e7bae61a8f5a3883ce398",
   "code/checkpoints.json": "be02ed9915cab43b2256dc30fa9f8339095fdf482c60695a05b17dbf15ad5a07",
   "code/experiments/__init__.py": "75f9836196e20e43b6fcce88bf0ce6c647c6fc0c4b6ed41696a777ea69e18b77",
@@ -794,7 +794,7 @@
   "code/experiments/rocksample_jax_2026_10/results/belief_steering_r7_twin_20261112/agent2_update316.json": "21e8ac34717bd2aae9ae5387f377b8f5b0bb3c0da736c2eef72b5c8c9af4ab87",
   "code/experiments/rocksample_jax_2026_10/results/belief_steering_r7_twin_20261112/findings.md": "68c2ddf2ce0052a46612d23f5ae829c90c509e1f40bde8402e6d0f40baa83bb1",
   "code/experiments/rocksample_jax_2026_10/results/belief_steering_r7_twin_20261112/tables.md": "8c912f00e65bd4bb8d6ed477256f5fbd929126a1e45ed0b44e18d304bb4419d0",
-  "code/experiments/rocksample_jax_2026_10/results/pc_diagnostic_r7_20261213/rerun_check.json": "94de993dd3d8f249c3a5c8d59b90abc5748aaaae76b0d53c51abb37887e46317",
+  "code/experiments/rocksample_jax_2026_10/results/pc_diagnostic_r7_20261213/rerun_check.json": "596f50577ec48627cafdf18351678bd9e063b739c254b7931bd5521efaa6d115",
   "code/experiments/rocksample_jax_2026_10/results/pc_diagnostic_r7_20261213/results.json": "b9689bc70e4b35c636858e9233bc1d1d7436389b61b629d86cfa118e21aa76ae",
   "code/experiments/rocksample_jax_2026_10/sweep.py": "872e7f8bac2dee736caa7ec145e56b6b892efa1b24b8d841f66475c97ef9eeed",
   "code/experiments/two_factor_coupled_moving_reward_steering_v2_jax_2026_11/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -889,7 +889,7 @@
   "paper/experiments/persistent_nuisance_v2/test_time_probe.py": "3008351d11a5f6bbb0602d314cf7b9dd3333b63da549145b4fcde1eba7194c77",
   "paper/experiments/persistent_nuisance_v2/time_probe.py": "51b4401a9a5d1e7559635170366203d2a4cba80b35248d56cf43dd7385fbf9ef",
   "paper/experiments/rocksample_PPO/README.md": "31e24cd787f2503ce0a1e2f6bfa5f60e6c294f5d4314df448a2ce16b7aed66fb",
-  "paper/experiments/within_class_eps02.md": "d0606ac34c4028eb6cecc0aa91f8324775fc365273c93a4a46da184d155c5607",
+  "paper/experiments/within_class_eps02.md": "b7ddb90576464dc155e8750d649e34f746b8199e817ba1baf546fb52569a6409",
   "paper/figures/belief_quotient_coarse_filter_combined.pdf": "8e7ac05b7c6eb54325bb646f56a4e2d3a3c48adc9728d28956393687e4de1abd",
   "paper/figures/belief_quotient_coarse_filter_eps02_method.md": "479c4c783b789dfd30931935e0853cbdfb0a56eb2ff7d94360c67417627397b9",
   "paper/figures/belief_quotient_ladder_eps02_geometry_method.md": "887a82fcd5441fa56bbafd6c8c6bbc81e27526a05df25c41b41ad6257c0a23ac",

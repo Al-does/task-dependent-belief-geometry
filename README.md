@@ -18,6 +18,8 @@ learning agents represent and use task-dependent belief geometry".
 - `code/checkpoints.json`: the checkpoints that the frozen-checkpoint analyses
   (steering, within-class probes, RockSample diagnostics) load, with SHA-256.
   The checkpoints themselves are not distributed with this repository.
+  Rerunning those analyses therefore means retraining with the recipes
+  first; retrained agents will not be bit-identical to the reported ones.
 - `MANIFEST.json`: the revisions this release was assembled from and the
   SHA-256 of every file.
 
@@ -59,9 +61,10 @@ uv run rl-harness experiments.mess3_token_guess_cycle_2.ppo.experiment --smoke
 ```
 
 The JAX studies (the Belief-Quotient Ladder, Reward Relevance and RockSample)
-need the `jax` dependency group. Analyses on frozen checkpoints need the
-checkpoints listed in `code/checkpoints.json`; the analysis reports they
-produced are included.
+need the `jax` dependency group. The reports of the analyses on frozen
+checkpoints are included, so every reported number can be checked against a
+stored file without the checkpoints. Storage locations named in the run
+manifests are private.
 
 ## Provenance identifiers
 

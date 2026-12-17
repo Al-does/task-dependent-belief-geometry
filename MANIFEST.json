@@ -1,5 +1,5 @@
 {
- "deep_beliefs_revision": "29662b024ed580eb0f8408a97852d0b0fba0904d",
+ "deep_beliefs_revision": "9302cf24a140846cabb9d4d0690cab4ddaa66f4c",
  "excluded_tests": {
   "tests/test_nuisance_within_class.py": "covers an earlier within-class analysis whose source runs are not in this release",
   "tests/test_rocksample_belief_steering_continuation.py": "reads reports of an earlier probe-direction study that is not in this release"
@@ -7,7 +7,8 @@
  "experiments_revision": "508d703ebce74bb7ccece13e280e587473cc54bc",
  "files": {
   ".gitignore": "576186a5a6d43c6df7ca7002e0cda1460d48e259e1db1385f47246ae34fa532b",
-  "README.md": "2cc7c939b9557621e16a55db1e204bdc2cff427d2edb2a9c1f5a461ff6cd8f79",
+  "LICENSE": "47149c7b3654e817e7f952602d185ad35a8d69fd44d3dcc99ea0938fb1af7191",
+  "README.md": "27ca17723997d36b84942c14bc5597bd972530b2ba2abfab6e46f36a0d37a23c",
   "code/.python-version": "02e735b3dfe1c32833eb550b7ff8ffa17f5f2bc3fa1e7bae61a8f5a3883ce398",
   "code/checkpoints.json": "be02ed9915cab43b2256dc30fa9f8339095fdf482c60695a05b17dbf15ad5a07",
   "code/experiments/__init__.py": "75f9836196e20e43b6fcce88bf0ce6c647c6fc0c4b6ed41696a777ea69e18b77",

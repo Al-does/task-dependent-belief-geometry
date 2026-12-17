@@ -71,3 +71,7 @@ manifests are private.
 The records cite commit hashes and pull-request numbers. They identify
 revisions of the private development repository from which this release was
 assembled and are kept so that each result stays traceable.
+
+## License
+
+This repository is released under the MIT License; see `LICENSE`.

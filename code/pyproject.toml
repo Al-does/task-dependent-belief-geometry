@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task-dependent-belief-geometry"
+version = "0.1.0"
+description = "Experiment recipes and analyses for 'Deep reinforcement learning agents represent and use task-dependent belief geometry'"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+    "rl-harness[storage]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["experiments*"]
+namespaces = true
+
+[tool.uv.sources]
+rl-harness = { git = "https://github.com/Al-does/RL-Harness", rev = "a267508fdeb523e95b3ef3fc42119102540bbe38" }
+
+[tool.pytest.ini_options]
+markers = ["slow: long-running tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+# Provisioning CLI lives in the library; install vastai here so colleagues can
+# run `uv run --group devops python -m devops.vast.provision` from this repo.
+devops = [
+    "vastai>=0.2.0",
+]
+# Pure-JAX training stack (experiments/rocksample_jax_2026_10); `jax-cuda` for GPU boxes.
+jax = [
+    "jax==0.11.1",
+    "optax==0.2.8",
+]
+jax-cuda = [
+    "jax[cuda13]==0.11.1",
+    "optax==0.2.8",
+]

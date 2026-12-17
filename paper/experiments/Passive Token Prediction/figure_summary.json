@@ -1,0 +1,84 @@
+{
+  "source_repository": "alex-rl-experiments",
+  "checkpoint_selection": {
+    "rule": "last measured checkpoint with agent_steps <= 662029",
+    "cutoff_tokens": 662029,
+    "token_accounting": "one newly revealed token per sampled environment step"
+  },
+  "curve": {
+    "ce": {
+      "label": "Cross-entropy",
+      "run_id": "mess3_token_guess_cycle_2-supervised_ce-seed45-2p5m-ppomatch",
+      "experiment_commit": "ec46f846b066ce956fbaf7d528d1e207069d64fe",
+      "harness_commit": "a0f669e4930c886edff276808c478314e4071044",
+      "curve_file": "experiments/mess3_token_guess_cycle_2/supervised_ce/results/mess3_token_guess_cycle_2-supervised_ce-seed45-2p5m-ppomatch/checkpoint_probe_curve.json",
+      "curve_sha256": "dc42e322294ee4cf56a8670e6451243b6b95b7d752e7fcf58f9551511e64e6d2",
+      "selected_agent_steps": 626197,
+      "selected_r_squared": 0.9963084367544062,
+      "selected_one_minus_r_squared": 0.003691563245593832,
+      "simplex_source_file": "experiments/mess3_token_guess_cycle_2/supervised_ce/results/mess3_token_guess_cycle_2-supervised_ce-seed45-2p5m-ppomatch/checkpoint_probes/steps_000626197/belief_simplex.png",
+      "simplex_source_sha256": "c921f6c8d48fda2cd1f8dac6f0f3908c9e4ec88c6bacec7d82133d84329057de",
+      "plotted_checkpoints": [
+        {
+          "agent_steps": 0,
+          "r_squared": 0.9713771620265202,
+          "one_minus_r_squared": 0.028622837973479753
+        },
+        {
+          "agent_steps": 306709,
+          "r_squared": 0.9960897816524485,
+          "one_minus_r_squared": 0.003910218347551453
+        },
+        {
+          "agent_steps": 626197,
+          "r_squared": 0.9963084367544062,
+          "one_minus_r_squared": 0.003691563245593832
+        }
+      ]
+    },
+    "ppo": {
+      "label": "PPO",
+      "run_id": "mess3_token_guess_cycle_2-ppo-seed45-2p5m",
+      "experiment_commit": "cf7596050c36b5f662b913ec8f92e8a04739bd0d",
+      "harness_commit": "a0f669e4930c886edff276808c478314e4071044",
+      "curve_file": "experiments/mess3_token_guess_cycle_2/ppo/results/mess3_token_guess_cycle_2-ppo-seed45-2p5m/checkpoint_probe_curve.json",
+      "curve_sha256": "b91e1e4c7f815b076e7f62dda9142974b39563aab0caacbfdf6f657e43046366",
+      "selected_agent_steps": 662029,
+      "selected_r_squared": 0.9964870721203123,
+      "selected_one_minus_r_squared": 0.0035129278796877106,
+      "simplex_source_file": "experiments/mess3_token_guess_cycle_2/ppo/results/mess3_token_guess_cycle_2-ppo-seed45-2p5m/checkpoint_probes/steps_000662029/belief_simplex.png",
+      "simplex_source_sha256": "c579d4c57047b21ad27e05e82225ca5e2798a5f79a954fcdc760cf878f6efba5",
+      "plotted_checkpoints": [
+        {
+          "agent_steps": 0,
+          "r_squared": 0.9713771620265202,
+          "one_minus_r_squared": 0.028622837973479753
+        },
+        {
+          "agent_steps": 331001,
+          "r_squared": 0.9958789318169194,
+          "one_minus_r_squared": 0.004121068183080556
+        },
+        {
+          "agent_steps": 662029,
+          "r_squared": 0.9964870721203123,
+          "one_minus_r_squared": 0.0035129278796877106
+        }
+      ]
+    }
+  },
+  "simplex": {
+    "n_points_per_panel": 80000,
+    "source_display_transform": "negative decoded coordinates clipped to zero, then each row renormalized",
+    "matched_target_panel_verified_pixel_identical": true,
+    "panels": [
+      "Bayesian Target",
+      "Cross Entropy",
+      "PPO"
+    ]
+  },
+  "outputs": [
+    "figures/passive_token_prediction_belief_r2.pdf",
+    "figures/passive_token_prediction_belief_simplex.pdf"
+  ]
+}

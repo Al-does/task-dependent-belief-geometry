@@ -1,0 +1,755 @@
+{
+  "verification": "live object presence and size versus durability manifest; not a hash download audit",
+  "runs": [
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 42,
+      "run_id": "20261115T200146Z-2521a721",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 43,
+      "run_id": "20261116T185439Z-84597d42",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 44,
+      "run_id": "20261116T185553Z-b7c0cd5b",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 45,
+      "run_id": "20261116T191021Z-41a8916b",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 46,
+      "run_id": "20261116T185500Z-0b34b953",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 47,
+      "run_id": "20261116T190627Z-3ed1d66d",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 48,
+      "run_id": "20261116T185428Z-ea615ae5",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 49,
+      "run_id": "20261116T185934Z-c33a71a1",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 50,
+      "run_id": "20261116T185543Z-a89093db",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 51,
+      "run_id": "20261116T185017Z-722f514b",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 52,
+      "run_id": "20261116T190105Z-efba5033",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 53,
+      "run_id": "20261116T190459Z-9baa6c94",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 54,
+      "run_id": "20261116T191215Z-1badf7bf",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 55,
+      "run_id": "20261116T185217Z-cb593701",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_1",
+      "seed": 56,
+      "run_id": "20261116T185233Z-c9bcd9d5",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 42,
+      "run_id": "20261115T194341Z-aeb93b50",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 43,
+      "run_id": "20261116T191626Z-fbed243d",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 44,
+      "run_id": "20261116T191755Z-cc325aad",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 45,
+      "run_id": "20261116T193141Z-37027039",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 46,
+      "run_id": "20261116T191730Z-38896911",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 47,
+      "run_id": "20261116T192730Z-252a7ed9",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 48,
+      "run_id": "20261116T191609Z-00b7219a",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 49,
+      "run_id": "20261116T192134Z-978df4fa",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 50,
+      "run_id": "20261116T191834Z-72bb82cb",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 51,
+      "run_id": "20261116T191156Z-c2c19efd",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 52,
+      "run_id": "20261116T192420Z-d306a257",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 53,
+      "run_id": "20261116T192719Z-0a5e795e",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 54,
+      "run_id": "20261116T193419Z-892e0b53",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 55,
+      "run_id": "20261116T191356Z-efadf8e9",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_2",
+      "seed": 56,
+      "run_id": "20261116T191410Z-d46a0db4",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 42,
+      "run_id": "20261115T194441Z-fc34e4aa",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 43,
+      "run_id": "20261116T193810Z-8ff5b38c",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 44,
+      "run_id": "20261116T194122Z-e46b1711",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 45,
+      "run_id": "20261116T195303Z-42fca6b0",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 46,
+      "run_id": "20261116T194103Z-ed5dcd90",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 47,
+      "run_id": "20261116T194836Z-ed1f2f95",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 48,
+      "run_id": "20261116T193752Z-d34e56b3",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 49,
+      "run_id": "20261116T194406Z-752943e7",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 50,
+      "run_id": "20261116T194345Z-91a34aae",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 51,
+      "run_id": "20261116T193333Z-0b8e7032",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 52,
+      "run_id": "20261116T194716Z-5805fab1",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 53,
+      "run_id": "20261116T194937Z-d8f5be22",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 54,
+      "run_id": "20261116T195625Z-c509b1c0",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 55,
+      "run_id": "20261116T193537Z-afb3fa39",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "ladder",
+      "condition": "variant_3",
+      "seed": 56,
+      "run_id": "20261116T193546Z-4f7d41d6",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        818336
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 42,
+      "run_id": "20261116T184848Z-5ba1e023",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 43,
+      "run_id": "20261116T200152Z-9db245b8",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 44,
+      "run_id": "20261116T202001Z-5c781157",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 45,
+      "run_id": "20261116T201430Z-7c394b63",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 46,
+      "run_id": "20261116T195309Z-6e5e09b1",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 47,
+      "run_id": "20261116T200939Z-d03c94e5",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 48,
+      "run_id": "20261116T195934Z-0ac12339",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 49,
+      "run_id": "20261116T195649Z-010dbc00",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 50,
+      "run_id": "20261116T200607Z-16b33aa1",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 51,
+      "run_id": "20261116T195513Z-757eb8ea",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 52,
+      "run_id": "20261116T195307Z-2a8d5f73",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 53,
+      "run_id": "20261116T201200Z-8045ef83",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 54,
+      "run_id": "20261116T201835Z-b2369e1a",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 55,
+      "run_id": "20261116T195715Z-00ae1f1b",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_both",
+      "seed": 56,
+      "run_id": "20261116T195723Z-34f78c91",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 42,
+      "run_id": "20261116T191132Z-4bc7ecab",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 43,
+      "run_id": "20261116T202629Z-4ba6d746",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 44,
+      "run_id": "20261116T195809Z-5555d927",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 45,
+      "run_id": "20261116T203705Z-0f622fc7",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 46,
+      "run_id": "20261116T195645Z-ecba0bc4",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 47,
+      "run_id": "20261116T203120Z-22d638e9",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 48,
+      "run_id": "20261116T202207Z-94c15cc4",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 49,
+      "run_id": "20261116T195237Z-9bb9ef08",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 50,
+      "run_id": "20261116T202913Z-4e6743e9",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 51,
+      "run_id": "20261116T201747Z-93ded208",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 52,
+      "run_id": "20261116T195815Z-c57195ee",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 53,
+      "run_id": "20261116T203430Z-c784af79",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 54,
+      "run_id": "20261116T204135Z-77f453e6",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 55,
+      "run_id": "20261116T201945Z-3d1e8e2e",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    },
+    {
+      "family": "reward_factors",
+      "condition": "reward_factor_1",
+      "seed": 56,
+      "run_id": "20261116T201958Z-ce2238c6",
+      "checkpoint_count": 102,
+      "checkpoint_sizes_bytes": [
+        822968
+      ]
+    }
+  ]
+}

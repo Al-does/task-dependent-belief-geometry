@@ -1,0 +1,325 @@
+{
+  "conditions": {
+    "1": {
+      "bootstrap_seed": 20261118,
+      "condition": "Trivial Quotient",
+      "n_resamples": 10000,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "targets": {
+        "belief": {
+          "difference": {
+            "ci95": [
+              0.03670550534626703,
+              0.07034543745569033
+            ],
+            "mean": 0.05446062151258739
+          },
+          "matched_init": {
+            "ci95": [
+              0.7959946008728633,
+              0.8159336650007615
+            ],
+            "mean": 0.806531751427443
+          },
+          "n_seeds": 15,
+          "positive_seeds": 13,
+          "trained": {
+            "ci95": [
+              0.8455797848956367,
+              0.8722389285709834
+            ],
+            "mean": 0.8609923729400304
+          }
+        },
+        "delta": {
+          "difference": {
+            "ci95": [
+              0.018692283046673606,
+              0.08855902993875804
+            ],
+            "mean": 0.0524382697302789
+          },
+          "matched_init": {
+            "ci95": [
+              0.6561498384973022,
+              0.7272452950998052
+            ],
+            "mean": 0.6965753872206247
+          },
+          "n_seeds": 15,
+          "positive_seeds": 13,
+          "trained": {
+            "ci95": [
+              0.7257124786472599,
+              0.768962762724952
+            ],
+            "mean": 0.7490136569509036
+          }
+        },
+        "rho": {
+          "difference": {
+            "ci95": [
+              0.039722099090178174,
+              0.06852354380307765
+            ],
+            "mean": 0.05516182846527699
+          },
+          "matched_init": {
+            "ci95": [
+              0.8256013349817112,
+              0.8393830716848119
+            ],
+            "mean": 0.8323441360046877
+          },
+          "n_seeds": 15,
+          "positive_seeds": 14,
+          "trained": {
+            "ci95": [
+              0.8727788632382807,
+              0.8984242524930485
+            ],
+            "mean": 0.8875059644699647
+          }
+        }
+      },
+      "within_class_eligible_seeds": 0
+    },
+    "2": {
+      "bootstrap_seed": 20261118,
+      "condition": "Reward-State Quotient",
+      "n_resamples": 10000,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "targets": {
+        "belief": {
+          "difference": {
+            "ci95": [
+              -0.03809035848784151,
+              -0.003636643237698223
+            ],
+            "mean": -0.02076164636148289
+          },
+          "matched_init": {
+            "ci95": [
+              0.8790565079961861,
+              0.8911222492867614
+            ],
+            "mean": 0.8853812337198502
+          },
+          "n_seeds": 15,
+          "positive_seeds": 4,
+          "trained": {
+            "ci95": [
+              0.8504465190012427,
+              0.877821029499899
+            ],
+            "mean": 0.8646195873583674
+          }
+        },
+        "delta": {
+          "difference": {
+            "ci95": [
+              -0.09941351524249802,
+              -0.05538333650093605
+            ],
+            "mean": -0.07705314355053809
+          },
+          "matched_init": {
+            "ci95": [
+              0.8694602778964726,
+              0.8800616841459639
+            ],
+            "mean": 0.8747896078591777
+          },
+          "n_seeds": 15,
+          "positive_seeds": 0,
+          "trained": {
+            "ci95": [
+              0.776987843017038,
+              0.8177321932899344
+            ],
+            "mean": 0.7977364643086395
+          }
+        },
+        "rho": {
+          "difference": {
+            "ci95": [
+              0.05559177055826555,
+              0.07717904509431633
+            ],
+            "mean": 0.06624370401698798
+          },
+          "matched_init": {
+            "ci95": [
+              0.8914098628715031,
+              0.9124593423051709
+            ],
+            "mean": 0.9021331333151518
+          },
+          "n_seeds": 15,
+          "positive_seeds": 15,
+          "trained": {
+            "ci95": [
+              0.9639105420478651,
+              0.972687985484803
+            ],
+            "mean": 0.9683768373321401
+          }
+        }
+      },
+      "within_class_eligible_seeds": 15
+    },
+    "3": {
+      "bootstrap_seed": 20261118,
+      "condition": "Full-State Quotient",
+      "n_resamples": 10000,
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "targets": {
+        "belief": {
+          "difference": {
+            "ci95": [
+              0.10408858402897413,
+              0.1185008333548095
+            ],
+            "mean": 0.11147806911881795
+          },
+          "matched_init": {
+            "ci95": [
+              0.8335961600817656,
+              0.8468184987668954
+            ],
+            "mean": 0.8397091315103965
+          },
+          "n_seeds": 15,
+          "positive_seeds": 15,
+          "trained": {
+            "ci95": [
+              0.9479169571790699,
+              0.9541129133436443
+            ],
+            "mean": 0.9511872006292145
+          }
+        },
+        "delta": {
+          "difference": {
+            "ci95": [
+              0.11112218523130864,
+              0.12790912850713354
+            ],
+            "mean": 0.1199659752680448
+          },
+          "matched_init": {
+            "ci95": [
+              0.7879899821958594,
+              0.8043224939088105
+            ],
+            "mean": 0.795844090743771
+          },
+          "n_seeds": 15,
+          "positive_seeds": 15,
+          "trained": {
+            "ci95": [
+              0.9108523320080796,
+              0.9206941407787942
+            ],
+            "mean": 0.9158100660118158
+          }
+        },
+        "rho": {
+          "difference": {
+            "ci95": [
+              0.09884736769374737,
+              0.11564631155295128
+            ],
+            "mean": 0.10750584482705593
+          },
+          "matched_init": {
+            "ci95": [
+              0.8526108589065255,
+              0.8684606383113617
+            ],
+            "mean": 0.8599315867959353
+          },
+          "n_seeds": 15,
+          "positive_seeds": 15,
+          "trained": {
+            "ci95": [
+              0.9641907195362138,
+              0.9702364175449021
+            ],
+            "mean": 0.9674374316229913
+          }
+        }
+      },
+      "within_class_eligible_seeds": 15
+    }
+  },
+  "input": {
+    "path": "results/ladder_eps02_within_class.json",
+    "sha256": "10bdb6099a0284a61c0c6d42de18a7a1436952d9eb6037dad250ee9f32b01610"
+  },
+  "protocol": {
+    "bootstrap": "metrics.seed_mean_intervals with the stored n_resamples and bootstrap_seed: numpy default_rng(seed).integers(n_seeds, size=(n_resamples, n_seeds)) whole-training-seed resamples with replacement, equal weight per seed, identical resample indices for matched_init, trained and their paired difference; mean per resample; np.quantile [.025, .975] percentile interval",
+    "positive_seeds": "training seeds with per-seed difference > 0",
+    "seeds": "all primary-study training seeds per condition in stored run order (all_seed_descriptive); cont4b runs excluded; within_class_eligible_seeds counts multi-class finals, one-class scores are global accessibility",
+    "validation": "max absolute error of recomputed means and ci95 against stored all_seed_descriptive metrics: belief_difference is final_minus_matched_init; stored_mean_ci95 also covers trained and matched_init of all three targets",
+    "values": "eps02_metrics.values per run: pooled within-greedy-action-class held-out R2 of full_h probes; trained=final, matched_init=init encoder on final-policy histories; difference=trained-matched_init within training seed"
+  },
+  "schema_version": 1,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11",
+  "validation": {
+    "belief_difference_mean_ci95_max_abs_error": 0.0,
+    "stored_mean_ci95_max_abs_error": 0.0
+  },
+  "versions": {
+    "numpy": "2.5.1",
+    "python": "3.13.7"
+  }
+}

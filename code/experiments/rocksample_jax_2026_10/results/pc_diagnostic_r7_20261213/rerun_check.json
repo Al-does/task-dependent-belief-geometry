@@ -1,0 +1,366 @@
+{
+  "checkpoints": {
+    "origin": "APFS clones of files already downloaded in a sibling worktree's ignored artifacts/belief_steering_continuation folder; SHA-256 checked with shasum before and after copying and again by the loader against each run's durability manifest (size and digest)",
+    "records": [
+      {
+        "agent": 0,
+        "run": "20261002T191712Z-7f1dc1ef",
+        "seed_index": 3,
+        "sha256": "230f733d4c02a4ae80aa065f25aab15f8f2fc9d8b21c1431bcf50c7a928d08a7",
+        "update": 29
+      },
+      {
+        "agent": 1,
+        "run": "20261002T182024Z-ad0c3a34",
+        "seed_index": 2,
+        "sha256": "be500783921a4b6072456d2c5ce3ea6fb83b46c7d37e9e6c99b2475f21c6caf1",
+        "update": 29
+      },
+      {
+        "agent": 2,
+        "run": "20261002T191712Z-7f1dc1ef",
+        "seed_index": 2,
+        "sha256": "0caa851d001bd6af26353e0905cf17b6fba70dd3d4065869df3b98db93a4a8a0",
+        "update": 29
+      },
+      {
+        "agent": 0,
+        "run": "20261002T191712Z-7f1dc1ef",
+        "seed_index": 3,
+        "sha256": "fa10f7c985211d3e634311ecb337dc8f765d099eb45a3059da09511a37293c8d",
+        "update": 316
+      },
+      {
+        "agent": 1,
+        "run": "20261002T182024Z-ad0c3a34",
+        "seed_index": 2,
+        "sha256": "c785ae86b48860d7133de8eb85c6cc2a757047f6969b3208c143021b2a81c5a9",
+        "update": 316
+      },
+      {
+        "agent": 2,
+        "run": "20261002T191712Z-7f1dc1ef",
+        "seed_index": 2,
+        "sha256": "813a5218bef4a83cf5c89f2fbece3f7044cfdabe489aac293e6fd80596574108",
+        "update": 316
+      }
+    ]
+  },
+  "code": {
+    "driver": "experiments/rocksample_jax_2026_10/pc_diagnostic.py",
+    "driver_sha256": "7a56a6be9bc523337fa693b85a5cd43a42a20eeb65de2ca8e6ca64363f371feb",
+    "experiment_revision": "fec2184d232b92967cf89689ed731acaee9183ae",
+    "experiment_worktree_clean_tracked": true,
+    "harness_install": "editable sibling checkout imported by the virtual environment",
+    "harness_revision": "a267508fdeb523e95b3ef3fc42119102540bbe38",
+    "harness_worktree_clean": true
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 B2_ENDPOINT=https://unused.invalid B2_APPLICATION_KEY_ID=unused B2_APPLICATION_KEY=unused B2_BUCKET=unused python -m experiments.rocksample_jax_2026_10.pc_diagnostic --output experiments/rocksample_jax_2026_10/artifacts/pc_diagnostic_rerun/results.json --episodes 512 --updates 29 316 --agents 0 1 2",
+  "command_notes": [
+    "Run from the repository root of this worktree with the repository's Python 3.13 virtual environment.",
+    "The B2_* values are placeholders, not credentials: the loader constructs an S3 client unconditionally but downloads only missing files, and all checkpoints and durability manifests were already on disk.",
+    "No smoke flag exists; a 16-episode single-checkpoint run (--episodes 16 --agents 0 --updates 29) was used as the pipeline check before the full run."
+  ],
+  "comparison": {
+    "at_or_above_1e_5": 0,
+    "at_or_above_1e_6": 34,
+    "exactly_equal": 1550,
+    "identity_fields_identical": {
+      "agent": true,
+      "episodes": true,
+      "fit_seed": true,
+      "n_fit_rows": true,
+      "n_test_rows": true,
+      "run": true,
+      "seed_index": true,
+      "sha256": true,
+      "test_seed": true,
+      "update": true
+    },
+    "max_abs_diff": 3.483970357161248e-06,
+    "median_abs_diff": 8.683739338710694e-09,
+    "nonzero_below_1e_6": 19668,
+    "numeric_leaves": 21252,
+    "records": {
+      "committed": 6,
+      "rerun": 6
+    },
+    "row_counts": [
+      {
+        "agent": 0,
+        "n_fit_rows": 21107,
+        "n_test_rows": 21342,
+        "update": 29
+      },
+      {
+        "agent": 1,
+        "n_fit_rows": 23115,
+        "n_test_rows": 22779,
+        "update": 29
+      },
+      {
+        "agent": 2,
+        "n_fit_rows": 21578,
+        "n_test_rows": 20623,
+        "update": 29
+      },
+      {
+        "agent": 0,
+        "n_fit_rows": 19899,
+        "n_test_rows": 19998,
+        "update": 316
+      },
+      {
+        "agent": 1,
+        "n_fit_rows": 19817,
+        "n_test_rows": 19554,
+        "update": 316
+      },
+      {
+        "agent": 2,
+        "n_fit_rows": 18592,
+        "n_test_rows": 18721,
+        "update": 316
+      }
+    ],
+    "structure_type_string_mismatches": [],
+    "top_10": [
+      {
+        "abs_diff": 3.483970357161248e-06,
+        "committed": 0.04825761810903658,
+        "key": "[5](agent=2,update=316).per_rock[2].sites.block3.svs[3].corrs.sgn_at_rock",
+        "rerun": 0.04825413413867942
+      },
+      {
+        "abs_diff": 3.4156027978633763e-06,
+        "committed": 0.0054371851905271025,
+        "key": "[5](agent=2,update=316).per_rock[2].sites.block3.svs[3].corrs.sgn_delta_TV",
+        "rerun": 0.005433769587729239
+      },
+      {
+        "abs_diff": 3.244218594961046e-06,
+        "committed": 0.10029540972139003,
+        "key": "[5](agent=2,update=316).per_rock[2].sites.block3.svs[3].check_token_energy_frac",
+        "rerun": 0.10029216550279507
+      },
+      {
+        "abs_diff": 2.7994561023897413e-06,
+        "committed": 0.056503057740870916,
+        "key": "[5](agent=2,update=316).per_rock[2].sites.block3.svs[3].corrs.is_noncheck",
+        "rerun": 0.056500258284768526
+      },
+      {
+        "abs_diff": 2.7994561023758635e-06,
+        "committed": 0.0565030577408709,
+        "key": "[5](agent=2,update=316).per_rock[2].sites.block3.svs[3].corrs.is_check",
+        "rerun": 0.056500258284768526
+      },
+      {
+        "abs_diff": 2.175285724372207e-06,
+        "committed": 0.003501476520965221,
+        "key": "[5](agent=2,update=316).per_rock[2].sites.block3.svs[3].corrs.sgn_is_noncheck",
+        "rerun": 0.0034993012352408487
+      },
+      {
+        "abs_diff": 2.003746315537569e-06,
+        "committed": 12.024003851891461,
+        "key": "[5](agent=2,update=316).per_rock[1].sites.block2.eff_rank_other",
+        "rerun": 12.024005855637776
+      },
+      {
+        "abs_diff": 1.8992014025887016e-06,
+        "committed": 0.3231595816651682,
+        "key": "[5](agent=2,update=316).global_pca.final_norm.pc_individual[3].max_corr_belief",
+        "rerun": 0.3231614808665708
+      },
+      {
+        "abs_diff": 1.865016485247395e-06,
+        "committed": 6.284302239214662,
+        "key": "[2](agent=2,update=29).per_rock[5].sites.block2.eff_rank_other",
+        "rerun": 6.284300374198176
+      },
+      {
+        "abs_diff": 1.774976235578013e-06,
+        "committed": 0.022872618867989577,
+        "key": "[4](agent=1,update=316).per_rock[2].sites.final_norm.svs[1].corrs.sgn_is_noncheck",
+        "rerun": 0.022870843891754
+      }
+    ]
+  },
+  "environment": {
+    "jax": "0.11.1",
+    "jax_devices": [
+      "cpu:0"
+    ],
+    "jax_enable_x64": false,
+    "jaxlib": "0.11.1",
+    "machine": "arm64",
+    "numpy": "2.5.1",
+    "numpy_blas": "accelerate",
+    "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.7",
+    "scipy": "1.18.0",
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "files": {
+    "byte_identical_to_committed": false,
+    "committed": {
+      "path": "experiments/rocksample_jax_2026_10/results/pc_diagnostic_r7_20261213/results.json",
+      "sha256": "b9689bc70e4b35c636858e9233bc1d1d7436389b61b629d86cfa118e21aa76ae"
+    },
+    "rerun": {
+      "path": "experiments/rocksample_jax_2026_10/artifacts/pc_diagnostic_rerun/results.json (ignored, not committed)",
+      "sha256": "0e7527ccb4af76c6bc1c3b7be0afabda474ef3d2539585605313a364d350d08f"
+    },
+    "rerun_is_bitwise_deterministic_on_this_machine": true,
+    "rerun_repeat_sha256": "0e7527ccb4af76c6bc1c3b7be0afabda474ef3d2539585605313a364d350d08f"
+  },
+  "manuscript_numbers": {
+    "all_rounded_values_match_manuscript": true,
+    "definition": "means over 3 agents x 7 rocks (21 pairs) of per_rock[*].sites.<site> fields",
+    "max_abs_diff": 3.717579888373734e-08,
+    "values": {
+      "30M_update29": {
+        "block1_cos_check_vs_noncheck": {
+          "abs_diff": 1.8257133582721963e-09,
+          "committed": 0.812047192951991,
+          "committed_rounded": "0.81",
+          "manuscript": "0.81",
+          "rerun": 0.8120471911262777,
+          "rerun_rounded": "0.81",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_effective_rank": {
+          "abs_diff": 3.717579888373734e-08,
+          "committed": 3.596254517284885,
+          "committed_rounded": "3.60",
+          "manuscript": "3.60",
+          "rerun": 3.596254554460684,
+          "rerun_rounded": "3.60",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_sv1_variance": {
+          "abs_diff": 4.843748735439135e-09,
+          "committed": 0.5129893155473896,
+          "committed_rounded": "51.3%",
+          "manuscript": "51.3%",
+          "rerun": 0.5129893107036408,
+          "rerun_rounded": "51.3%",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_top4_displacement_energy": {
+          "abs_diff": 2.846381352838989e-09,
+          "committed": 0.7377168293392729,
+          "committed_rounded": "73.8%",
+          "manuscript": "73.8%",
+          "rerun": 0.7377168264928915,
+          "rerun_rounded": "73.8%",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_top8_displacement_energy": {
+          "abs_diff": 1.7314278899505098e-09,
+          "committed": 0.8129673303659593,
+          "committed_rounded": "81.3%",
+          "manuscript": "81.3%",
+          "rerun": 0.8129673286345314,
+          "rerun_rounded": "81.3%",
+          "rounded_values_match_manuscript": true
+        },
+        "final_norm_sv1_variance": {
+          "abs_diff": 9.69842428588663e-10,
+          "committed": 0.6287158452440135,
+          "committed_rounded": "62.9%",
+          "manuscript": "62.9%",
+          "rerun": 0.6287158462138559,
+          "rerun_rounded": "62.9%",
+          "rounded_values_match_manuscript": true
+        },
+        "final_norm_value_head_frac_in_U4": {
+          "abs_diff": 7.519564471092366e-09,
+          "committed": 0.18465369118578803,
+          "committed_rounded": "18.5%",
+          "manuscript": "18.5%",
+          "rerun": 0.1846536987053525,
+          "rerun_rounded": "18.5%",
+          "rounded_values_match_manuscript": true
+        }
+      },
+      "330M_update316": {
+        "block1_cos_check_vs_noncheck": {
+          "abs_diff": 2.7306744643240677e-09,
+          "committed": 0.7604848026257036,
+          "committed_rounded": "0.76",
+          "manuscript": "0.76",
+          "rerun": 0.7604848053563781,
+          "rerun_rounded": "0.76",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_effective_rank": {
+          "abs_diff": 2.9546655344603323e-08,
+          "committed": 2.3923203770067842,
+          "committed_rounded": "2.39",
+          "manuscript": "2.39",
+          "rerun": 2.392320347460129,
+          "rerun_rounded": "2.39",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_sv1_variance": {
+          "abs_diff": 1.0563916408301566e-10,
+          "committed": 0.6592539109643648,
+          "committed_rounded": "65.9%",
+          "manuscript": "65.9%",
+          "rerun": 0.659253911070004,
+          "rerun_rounded": "65.9%",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_top4_displacement_energy": {
+          "abs_diff": 5.971702021767555e-10,
+          "committed": 0.8334857321456096,
+          "committed_rounded": "83.3%",
+          "manuscript": "83.3%",
+          "rerun": 0.8334857315484394,
+          "rerun_rounded": "83.3%",
+          "rounded_values_match_manuscript": true
+        },
+        "block1_top8_displacement_energy": {
+          "abs_diff": 3.456894770437202e-10,
+          "committed": 0.8947030097141868,
+          "committed_rounded": "89.5%",
+          "manuscript": "89.5%",
+          "rerun": 0.8947030093684973,
+          "rerun_rounded": "89.5%",
+          "rounded_values_match_manuscript": true
+        },
+        "final_norm_sv1_variance": {
+          "abs_diff": 4.090660143951652e-09,
+          "committed": 0.766395826927808,
+          "committed_rounded": "76.6%",
+          "manuscript": "76.6%",
+          "rerun": 0.7663958228371479,
+          "rerun_rounded": "76.6%",
+          "rounded_values_match_manuscript": true
+        },
+        "final_norm_value_head_frac_in_U4": {
+          "abs_diff": 1.546975958444108e-08,
+          "committed": 0.2449392829323111,
+          "committed_rounded": "24.5%",
+          "manuscript": "24.5%",
+          "rerun": 0.24493929840207068,
+          "rerun_rounded": "24.5%",
+          "rounded_values_match_manuscript": true
+        }
+      }
+    }
+  },
+  "purpose": "Inference-only rerun of pc_diagnostic.py compared leaf by leaf with the committed results.json",
+  "schema": 1,
+  "verdict": "not byte-identical; all identity fields, checkpoint hashes and integer counts equal; numeric differences are at float32-noise level (max abs 3.48e-06, 34 of 21252 leaves at or above 1e-6, none at or above 1e-5); the listed manuscript numbers are unchanged at quoted precision",
+  "wall_time_seconds": {
+    "full_run": 108.13,
+    "note": "/usr/bin/time real, six checkpoints, CPU",
+    "repeat_run": 101.87
+  }
+}

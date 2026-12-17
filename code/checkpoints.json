@@ -1,0 +1,1034 @@
+[
+ {
+  "leaf": "ppo_bmax_r7",
+  "run_id": "20261002T182024Z-ad0c3a34",
+  "seed_index": 2,
+  "sha256": "be500783921a4b6072456d2c5ce3ea6fb83b46c7d37e9e6c99b2475f21c6caf1",
+  "study": "rocksample_jax_2026_10",
+  "update": 29
+ },
+ {
+  "leaf": "ppo_bmax_r7",
+  "run_id": "20261002T191712Z-7f1dc1ef",
+  "seed_index": 2,
+  "sha256": "0caa851d001bd6af26353e0905cf17b6fba70dd3d4065869df3b98db93a4a8a0",
+  "study": "rocksample_jax_2026_10",
+  "update": 29
+ },
+ {
+  "leaf": "ppo_bmax_r7",
+  "run_id": "20261002T191712Z-7f1dc1ef",
+  "seed_index": 3,
+  "sha256": "230f733d4c02a4ae80aa065f25aab15f8f2fc9d8b21c1431bcf50c7a928d08a7",
+  "study": "rocksample_jax_2026_10",
+  "update": 29
+ },
+ {
+  "leaf": "ppo_bmax_r7_cont330m",
+  "run_id": "20261002T182024Z-ad0c3a34",
+  "seed_index": 2,
+  "sha256": "c785ae86b48860d7133de8eb85c6cc2a757047f6969b3208c143021b2a81c5a9",
+  "study": "rocksample_jax_2026_10",
+  "update": 316
+ },
+ {
+  "leaf": "ppo_bmax_r7_cont330m",
+  "run_id": "20261002T191712Z-7f1dc1ef",
+  "seed_index": 2,
+  "sha256": "813a5218bef4a83cf5c89f2fbece3f7044cfdabe489aac293e6fd80596574108",
+  "study": "rocksample_jax_2026_10",
+  "update": 316
+ },
+ {
+  "leaf": "ppo_bmax_r7_cont330m",
+  "run_id": "20261002T191712Z-7f1dc1ef",
+  "seed_index": 3,
+  "sha256": "fa10f7c985211d3e634311ecb337dc8f765d099eb45a3059da09511a37293c8d",
+  "study": "rocksample_jax_2026_10",
+  "update": 316
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T184848Z-5ba1e023",
+  "seed": 42,
+  "sha256": "6d06fefd27866771a7334ae180059e350a9a9d2fc4b3f78f82d44e93d018ad08",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195307Z-2a8d5f73",
+  "seed": 52,
+  "sha256": "beee8854715f4f90e79be61f44e8fa3b711e856891d5c1bef0d11f11353f3a3e",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195309Z-6e5e09b1",
+  "seed": 46,
+  "sha256": "5ccbbcf2791aacfdd8b48f7fd44a89c0780b84a209fbd75d0a34aa30b8eec678",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195513Z-757eb8ea",
+  "seed": 51,
+  "sha256": "4a9538df9c04f17f1da5e906358527295f0f10716a198984cd817dbea9d33637",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195649Z-010dbc00",
+  "seed": 49,
+  "sha256": "1d9fec0ca5a5799860192e689f8cf141adf0a1b31654680e475d5a43b7f814e3",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195715Z-00ae1f1b",
+  "seed": 55,
+  "sha256": "bd81939f4df4ccef8f33d1be6a9312ed88cbfccf78ab7b5141464ed8bd745624",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195723Z-34f78c91",
+  "seed": 56,
+  "sha256": "24fa684bc177ecc0f7802acdb3f0cb958823ee8dc073735a6c993dce1c2ddb9d",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195934Z-0ac12339",
+  "seed": 48,
+  "sha256": "e270cc455747df0f9463af8403d64cbb3f85b109c6fee251d78c8960726b6828",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T200152Z-9db245b8",
+  "seed": 43,
+  "sha256": "c1245e5b74417f68696dc63fc61acaa8619184ef36d61a52eb2f6cbebc27d77d",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T200607Z-16b33aa1",
+  "seed": 50,
+  "sha256": "bf2b5aec4891bbf9fc2333ccf9e4b0f55c13cae720c586d3c8d54ada6a587fee",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T200939Z-d03c94e5",
+  "seed": 47,
+  "sha256": "4ae98360efa44582c67c01c39894b6f29aabf72f7aa3fc4f1f9666143c77267b",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T201200Z-8045ef83",
+  "seed": 53,
+  "sha256": "954a2963661af5498295020cc66117f7e8ae296cd6238c842860b6cb36352f35",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T201430Z-7c394b63",
+  "seed": 45,
+  "sha256": "3073c9091dfa712d8ae2bbfc1dec6b5e4577a7eaff9f492ee892c9e8797d291e",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T201835Z-b2369e1a",
+  "seed": 54,
+  "sha256": "6a9b15d1cc2438cc28642f598c34f1211358664ab3f0059694c17a029fa7356d",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "reward_both_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T202001Z-5c781157",
+  "seed": 44,
+  "sha256": "3202a97cd392154289f8011ca1db84f028c49cb9c87c26d57abba919dc81566e",
+  "study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261115T200146Z-2521a721",
+  "seed": 42,
+  "sha256": "0d3f591ed8521b3546bf8f196e8d3e1b30c958c4d3976196b728c71a2cd2f853",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261115T210344Z-38335f5d",
+  "seed": 42,
+  "sha256": "0d3f591ed8521b3546bf8f196e8d3e1b30c958c4d3976196b728c71a2cd2f853",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185017Z-722f514b",
+  "seed": 51,
+  "sha256": "22edcdf29c7528d35c61dba226c83d5be21ab9fe2f1781bf21e8c7c5e263a35c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185217Z-cb593701",
+  "seed": 55,
+  "sha256": "ec65ffca23fc62e1f71331a702e7b345dbf42374432bcfbfae69b859455f528f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185233Z-c9bcd9d5",
+  "seed": 56,
+  "sha256": "02c016a33dba4f7d92b7cf221e191bd49d6186f13b1a5bb761b8f2ac2a02847c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185428Z-ea615ae5",
+  "seed": 48,
+  "sha256": "e34dbe77e3ed33e36ef0e9a0e8059abb132d5c63f71836d131142c1b1fb84e0a",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185439Z-84597d42",
+  "seed": 43,
+  "sha256": "c56dc10e07eca8da83f571b94b3e9308e5eafadb051662f8de4abffd4fb61300",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185500Z-0b34b953",
+  "seed": 46,
+  "sha256": "5e83c38795f2c000d10592064da3eb056069f8cfe4a9c1f36af9f0e6cb7d9a01",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185543Z-a89093db",
+  "seed": 50,
+  "sha256": "715509afdf72fcac10ec0bcf34899d4be808d2cfe39fe5296fc02fecd84863a7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185553Z-b7c0cd5b",
+  "seed": 44,
+  "sha256": "4f8ab6d0ba2de19d6841781aa3e06b276b7b0fb5307dc643f13400d0c64fd4ab",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T185934Z-c33a71a1",
+  "seed": 49,
+  "sha256": "03ba4c2e80d77085b8fecc8ffc9248b726ae9f14bbe371e6ff31417a5097d83e",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T190105Z-efba5033",
+  "seed": 52,
+  "sha256": "a5b0def3b9f2441ce01c0d36b818e16933a2c4df236e5c76904734f39129ffa0",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T190459Z-9baa6c94",
+  "seed": 53,
+  "sha256": "e660d14c25aa50c2ed35c7df3661f9bb459201ad9acd6e3671714660a2364443",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T190627Z-3ed1d66d",
+  "seed": 47,
+  "sha256": "b0facbefe521a88a4790ce34cc68f9144fcfbbea4d0e77ee72d91dde2dfc388f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191021Z-41a8916b",
+  "seed": 45,
+  "sha256": "135941717cec2a3259c41413c9effd972ec896089c83c8fb3b7d7cc6b78040b1",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191215Z-1badf7bf",
+  "seed": 54,
+  "sha256": "6c3cc92b45062a2ea7fd761a82f2f1147af367a85022e8701a0fb01628c8dbda",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261115T200146Z-2521a721",
+  "seed": 42,
+  "sha256": "571a4840f8898276e7d4b346e1fca6d41d5f0fda0188c9020c283a6fa3027440",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185017Z-722f514b",
+  "seed": 51,
+  "sha256": "19893fe9be7e2a877c48faf2fc5e84fe591f182753d7d6d2c472900f412c0e2c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185217Z-cb593701",
+  "seed": 55,
+  "sha256": "ce7374a8c89fb9601a67f7d9f08cc2a48d1be3c2fd6a2cf8370ea1150847f6e2",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185233Z-c9bcd9d5",
+  "seed": 56,
+  "sha256": "dc71c627bb9dacc147024e853de3736ea194d908d12b6c4684043c2033f24c49",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185428Z-ea615ae5",
+  "seed": 48,
+  "sha256": "b224efbe1b8ac941cea4398a05ae608f3c47c70358a38295d68385336dbf5f44",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185439Z-84597d42",
+  "seed": 43,
+  "sha256": "a21ebc5e342ca43801d63d9bac9eb044bdd67a0ac85c5b7e568098b954138ab7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185500Z-0b34b953",
+  "seed": 46,
+  "sha256": "2aae6015a19b6b34666a727cf450202174edd7ffe22d9d4e13e47175f3d81c0e",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185543Z-a89093db",
+  "seed": 50,
+  "sha256": "ac2ddaf8b21f3e1c8bc80c5cd1d5e9db3322df053b7a363a6ec7523a72175f77",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185553Z-b7c0cd5b",
+  "seed": 44,
+  "sha256": "135bb1318ee9d90d5f58af2b741f9c0dae879ee502eafc237923d00dd47771c5",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T185934Z-c33a71a1",
+  "seed": 49,
+  "sha256": "cc4b7d8b8d625e55bab5ca010baf5ea7b47f4a31fd99e10be31f401329dd9be3",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T190105Z-efba5033",
+  "seed": 52,
+  "sha256": "ef5862303cff830494880ec817c47ab5ed0d0d2b1d22d6173dd89fbf1b4e5477",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T190459Z-9baa6c94",
+  "seed": 53,
+  "sha256": "bd484c83447a3b942151013660b18d89c5a9ae29ca8e484e3715ba039a367c02",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T190627Z-3ed1d66d",
+  "seed": 47,
+  "sha256": "f804e871511f2dc230a31991265719e7ebd85542e3ae0f3ae650b93a87c8e6ca",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191021Z-41a8916b",
+  "seed": 45,
+  "sha256": "bb3107bf47bd33233abadb7e3e95ed0dd54961defed6a6407fa1f6b35945835b",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191215Z-1badf7bf",
+  "seed": 54,
+  "sha256": "4eaaacdc804fbf01be0e017c6b3624525bc1cc86adfcd52341d609f49bb2260c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_1_transformer",
+  "path": "checkpoints/step_4024434688.npz",
+  "run_id": "20261115T210344Z-38335f5d",
+  "seed": 42,
+  "sha256": "f127e9e1d9cc88f11f1167ae474d2d75f40075bdbe3cb20f08a70174aa7ab436",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261115T194341Z-aeb93b50",
+  "seed": 42,
+  "sha256": "0d3f591ed8521b3546bf8f196e8d3e1b30c958c4d3976196b728c71a2cd2f853",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261115T210349Z-4196ad25",
+  "seed": 42,
+  "sha256": "0d3f591ed8521b3546bf8f196e8d3e1b30c958c4d3976196b728c71a2cd2f853",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191156Z-c2c19efd",
+  "seed": 51,
+  "sha256": "22edcdf29c7528d35c61dba226c83d5be21ab9fe2f1781bf21e8c7c5e263a35c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191356Z-efadf8e9",
+  "seed": 55,
+  "sha256": "ec65ffca23fc62e1f71331a702e7b345dbf42374432bcfbfae69b859455f528f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191410Z-d46a0db4",
+  "seed": 56,
+  "sha256": "02c016a33dba4f7d92b7cf221e191bd49d6186f13b1a5bb761b8f2ac2a02847c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191609Z-00b7219a",
+  "seed": 48,
+  "sha256": "e34dbe77e3ed33e36ef0e9a0e8059abb132d5c63f71836d131142c1b1fb84e0a",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191626Z-fbed243d",
+  "seed": 43,
+  "sha256": "c56dc10e07eca8da83f571b94b3e9308e5eafadb051662f8de4abffd4fb61300",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191730Z-38896911",
+  "seed": 46,
+  "sha256": "5e83c38795f2c000d10592064da3eb056069f8cfe4a9c1f36af9f0e6cb7d9a01",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191755Z-cc325aad",
+  "seed": 44,
+  "sha256": "4f8ab6d0ba2de19d6841781aa3e06b276b7b0fb5307dc643f13400d0c64fd4ab",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T191834Z-72bb82cb",
+  "seed": 50,
+  "sha256": "715509afdf72fcac10ec0bcf34899d4be808d2cfe39fe5296fc02fecd84863a7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T192134Z-978df4fa",
+  "seed": 49,
+  "sha256": "03ba4c2e80d77085b8fecc8ffc9248b726ae9f14bbe371e6ff31417a5097d83e",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T192420Z-d306a257",
+  "seed": 52,
+  "sha256": "a5b0def3b9f2441ce01c0d36b818e16933a2c4df236e5c76904734f39129ffa0",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T192719Z-0a5e795e",
+  "seed": 53,
+  "sha256": "e660d14c25aa50c2ed35c7df3661f9bb459201ad9acd6e3671714660a2364443",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T192730Z-252a7ed9",
+  "seed": 47,
+  "sha256": "b0facbefe521a88a4790ce34cc68f9144fcfbbea4d0e77ee72d91dde2dfc388f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193141Z-37027039",
+  "seed": 45,
+  "sha256": "135941717cec2a3259c41413c9effd972ec896089c83c8fb3b7d7cc6b78040b1",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193419Z-892e0b53",
+  "seed": 54,
+  "sha256": "6c3cc92b45062a2ea7fd761a82f2f1147af367a85022e8701a0fb01628c8dbda",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261115T194341Z-aeb93b50",
+  "seed": 42,
+  "sha256": "6036a76c1f0c40b2a13481bf52787803e9cef390fd5fae07d7248e0b1966ce6a",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191156Z-c2c19efd",
+  "seed": 51,
+  "sha256": "02d44af7f596f082dd50ad82eb651dda2a899aefdefb0b705a5bf364d879c250",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191356Z-efadf8e9",
+  "seed": 55,
+  "sha256": "fb6418b5a06c6bde83b34016cd095fdfea6398986bdd15484f8b276b2725c82b",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191410Z-d46a0db4",
+  "seed": 56,
+  "sha256": "dabbd56c0a6a7270f2d9251dc8761fd9aa6f4c027f3c59e15d0dbcb260d2a3e9",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191609Z-00b7219a",
+  "seed": 48,
+  "sha256": "3023244a1b60f839811b8fe2bb8042acbb2c825dfd92aa60ad61def4cf8ea5b7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191626Z-fbed243d",
+  "seed": 43,
+  "sha256": "f773b84e0d9c357eaf2514a7ab0d0e740b240a6355fdf05797e7ffffbad334ac",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191730Z-38896911",
+  "seed": 46,
+  "sha256": "8fdd5b030a360a029d32b70d0858e42484f11235d3ea1996e865df91e499596b",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191755Z-cc325aad",
+  "seed": 44,
+  "sha256": "71deb52178681ee50c98a5e638f5adba4b5f089e503ff65647e6bfba1e6adca9",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T191834Z-72bb82cb",
+  "seed": 50,
+  "sha256": "4484cce57643166f40c5844117f57eeffa6dbbc18ce61db7b36f27022352955f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T192134Z-978df4fa",
+  "seed": 49,
+  "sha256": "5b42a999d8174caf0bf73a156bd71bddff8d50fac512b99e61f22b5532ea874c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T192420Z-d306a257",
+  "seed": 52,
+  "sha256": "b80c1cd840eab3d4e1237da909540d44065de8edc92b8a09885e43178af072f8",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T192719Z-0a5e795e",
+  "seed": 53,
+  "sha256": "d48f26830faf8842f32cbb55e15922bb9b5b189a5d850fee95f365b64e7a3ee0",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T192730Z-252a7ed9",
+  "seed": 47,
+  "sha256": "de2798ebd816a62cea96c272c9c75280d19b4d16f701028d606c4911bc1c09b3",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193141Z-37027039",
+  "seed": 45,
+  "sha256": "ebe3740fe817cb12c50d1277ce0f8480f1fa0e46a79ea0fc8a843ba374ac7ff7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193419Z-892e0b53",
+  "seed": 54,
+  "sha256": "01df11e30774595d26e87690590c9df0f1d91d900a7c28695696cb221525aa97",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_2_transformer",
+  "path": "checkpoints/step_4024434688.npz",
+  "run_id": "20261115T210349Z-4196ad25",
+  "seed": 42,
+  "sha256": "d8a630f16ce93d2655071e75dc381fecc9a57ade468c8268951af2bf5e58166e",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261115T194441Z-fc34e4aa",
+  "seed": 42,
+  "sha256": "0d3f591ed8521b3546bf8f196e8d3e1b30c958c4d3976196b728c71a2cd2f853",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261115T210506Z-e539da7f",
+  "seed": 42,
+  "sha256": "0d3f591ed8521b3546bf8f196e8d3e1b30c958c4d3976196b728c71a2cd2f853",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193333Z-0b8e7032",
+  "seed": 51,
+  "sha256": "22edcdf29c7528d35c61dba226c83d5be21ab9fe2f1781bf21e8c7c5e263a35c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193537Z-afb3fa39",
+  "seed": 55,
+  "sha256": "ec65ffca23fc62e1f71331a702e7b345dbf42374432bcfbfae69b859455f528f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193546Z-4f7d41d6",
+  "seed": 56,
+  "sha256": "02c016a33dba4f7d92b7cf221e191bd49d6186f13b1a5bb761b8f2ac2a02847c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193752Z-d34e56b3",
+  "seed": 48,
+  "sha256": "e34dbe77e3ed33e36ef0e9a0e8059abb132d5c63f71836d131142c1b1fb84e0a",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T193810Z-8ff5b38c",
+  "seed": 43,
+  "sha256": "c56dc10e07eca8da83f571b94b3e9308e5eafadb051662f8de4abffd4fb61300",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194103Z-ed5dcd90",
+  "seed": 46,
+  "sha256": "5e83c38795f2c000d10592064da3eb056069f8cfe4a9c1f36af9f0e6cb7d9a01",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194122Z-e46b1711",
+  "seed": 44,
+  "sha256": "4f8ab6d0ba2de19d6841781aa3e06b276b7b0fb5307dc643f13400d0c64fd4ab",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194345Z-91a34aae",
+  "seed": 50,
+  "sha256": "715509afdf72fcac10ec0bcf34899d4be808d2cfe39fe5296fc02fecd84863a7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194406Z-752943e7",
+  "seed": 49,
+  "sha256": "03ba4c2e80d77085b8fecc8ffc9248b726ae9f14bbe371e6ff31417a5097d83e",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194716Z-5805fab1",
+  "seed": 52,
+  "sha256": "a5b0def3b9f2441ce01c0d36b818e16933a2c4df236e5c76904734f39129ffa0",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194836Z-ed1f2f95",
+  "seed": 47,
+  "sha256": "b0facbefe521a88a4790ce34cc68f9144fcfbbea4d0e77ee72d91dde2dfc388f",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T194937Z-d8f5be22",
+  "seed": 53,
+  "sha256": "e660d14c25aa50c2ed35c7df3661f9bb459201ad9acd6e3671714660a2364443",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T195303Z-42fca6b0",
+  "seed": 45,
+  "sha256": "135941717cec2a3259c41413c9effd972ec896089c83c8fb3b7d7cc6b78040b1",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_0000000000.npz",
+  "run_id": "20261116T195625Z-c509b1c0",
+  "seed": 54,
+  "sha256": "6c3cc92b45062a2ea7fd761a82f2f1147af367a85022e8701a0fb01628c8dbda",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261115T194441Z-fc34e4aa",
+  "seed": 42,
+  "sha256": "d43a629419a7795ed18202e1537883906dba69e889575bb7cc090b0a21366589",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193333Z-0b8e7032",
+  "seed": 51,
+  "sha256": "f70e72f866a76856c6df5c9a2f0af05724b771f3c757aecfb55d7c9a0844633b",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193537Z-afb3fa39",
+  "seed": 55,
+  "sha256": "fdd44fa5740f41b82505ab4569e2ca492493e140210b17362ff920b1824d8048",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193546Z-4f7d41d6",
+  "seed": 56,
+  "sha256": "f5dfbcdcafc957a2c5a1da983c36cc00c922af965289038e9f8672d252b58aea",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193752Z-d34e56b3",
+  "seed": 48,
+  "sha256": "21785b5be689c6cb9438b68ce159397b2f889bc7497d46e92a6013f8b0ea7b32",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T193810Z-8ff5b38c",
+  "seed": 43,
+  "sha256": "3aa1eccb5d539b85a5a32f178eb2d9e0a0013e572a7a982d012eccf8dbb500e3",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194103Z-ed5dcd90",
+  "seed": 46,
+  "sha256": "8854d779a168af2374d922732073c0bcbbb3188b9484f7f57a38eac577cdb594",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194122Z-e46b1711",
+  "seed": 44,
+  "sha256": "bcd4274b1d593ee0a3484f9cfe1623ed6ad9e7ccfcdff240ba507f2e0bb144d0",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194345Z-91a34aae",
+  "seed": 50,
+  "sha256": "bc3d8fc3720f5476d0413c43731e4919adeabe15b3db61733a2bd8b86a39197c",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194406Z-752943e7",
+  "seed": 49,
+  "sha256": "fcb18758ef1f7d4b38e7aed58331204580d308452bcde99f01c885332b32ba54",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194716Z-5805fab1",
+  "seed": 52,
+  "sha256": "232c18fe8c3bb59f65a1938dcf77769e0daff6cdd71636475c4fc210acd05948",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194836Z-ed1f2f95",
+  "seed": 47,
+  "sha256": "44c883f3305ae6acb90746ad481a5e3320198c249df08f65d05071517930d748",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T194937Z-d8f5be22",
+  "seed": 53,
+  "sha256": "cc1f6b63b858d0b88508d1da48c13cd49ccf232e97cd141a2eba3bb3fb1aa429",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195303Z-42fca6b0",
+  "seed": 45,
+  "sha256": "b8ddd0fe86d6398e331feb2627b381294bc005a2940d5e3ec69ef17c152e59c7",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_2012217344.npz",
+  "run_id": "20261116T195625Z-c509b1c0",
+  "seed": 54,
+  "sha256": "c77b99af7ecc5b810a31ae717e4ab33008a6b7d8747abb7dada003d4ebe2c232",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_2026_11"
+ },
+ {
+  "leaf": "variant_3_transformer",
+  "path": "checkpoints/step_4024434688.npz",
+  "run_id": "20261115T210506Z-e539da7f",
+  "seed": 42,
+  "sha256": "1a057da1107a89dfba7874410bfe1e111948261a5a1508c42baf9d5cb57e332d",
+  "size_bytes": 818336,
+  "study": "belief_quotient_persistent_nuisance_eps02_jax_temp15_cont4b_2026_11"
+ }
+]

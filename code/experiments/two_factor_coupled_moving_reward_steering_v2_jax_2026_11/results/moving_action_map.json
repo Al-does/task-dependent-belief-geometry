@@ -1,0 +1,333 @@
+{
+ "action_map": "discounted",
+ "argmax_unchanged_in_float32": true,
+ "conventions": {
+  "argmax": "factor component of np.argmax_a Q_t(s,a) (first maximum in ACTION_PAIRS order)",
+  "optimal": "factor components of joint actions within tie_tolerance of max_a Q_t(s,a)",
+  "q": "Q_t(s,a) = r_t(s) + gamma * sum_s' T_a(s,s') max_a' Q_{t+1}(s',a'); Q_horizon = 0",
+  "states": "manuscript names (code index + 1); the other factor is in state 1",
+  "steps": "inclusive [first, last]; the action at step t moves the state paid at t + 1"
+ },
+ "factor_1": {
+  "state_1": [
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive"
+    ],
+    "steps": [
+     0,
+     1022
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop",
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     1023,
+     1023
+    ]
+   }
+  ],
+  "state_2": [
+   {
+    "argmax": "negative",
+    "optimal": [
+     "negative"
+    ],
+    "steps": [
+     0,
+     1022
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop",
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     1023,
+     1023
+    ]
+   }
+  ],
+  "state_3": [
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop"
+    ],
+    "steps": [
+     0,
+     1022
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop",
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     1023,
+     1023
+    ]
+   }
+  ]
+ },
+ "factor_1_action_independent_of_factor_2_state": true,
+ "factor_2": {
+  "state_1": [
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive"
+    ],
+    "steps": [
+     0,
+     249
+    ]
+   },
+   {
+    "argmax": "negative",
+    "optimal": [
+     "negative"
+    ],
+    "steps": [
+     250,
+     495
+    ]
+   },
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive"
+    ],
+    "steps": [
+     496,
+     761
+    ]
+   },
+   {
+    "argmax": "negative",
+    "optimal": [
+     "negative"
+    ],
+    "steps": [
+     762,
+     1022
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop",
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     1023,
+     1023
+    ]
+   }
+  ],
+  "state_2": [
+   {
+    "argmax": "negative",
+    "optimal": [
+     "negative"
+    ],
+    "steps": [
+     0,
+     249
+    ]
+   },
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive"
+    ],
+    "steps": [
+     250,
+     495
+    ]
+   },
+   {
+    "argmax": "negative",
+    "optimal": [
+     "negative"
+    ],
+    "steps": [
+     496,
+     761
+    ]
+   },
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive"
+    ],
+    "steps": [
+     762,
+     1022
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop",
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     1023,
+     1023
+    ]
+   }
+  ],
+  "state_3": [
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop"
+    ],
+    "steps": [
+     0,
+     249
+    ]
+   },
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     250,
+     495
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop"
+    ],
+    "steps": [
+     496,
+     761
+    ]
+   },
+   {
+    "argmax": "positive",
+    "optimal": [
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     762,
+     1022
+    ]
+   },
+   {
+    "argmax": "noop",
+    "optimal": [
+     "noop",
+     "positive",
+     "negative"
+    ],
+    "steps": [
+     1023,
+     1023
+    ]
+   }
+  ]
+ },
+ "factor_2_action_independent_of_factor_1_state": true,
+ "factor_2_reward_switch_steps": [
+  256,
+  512,
+  768
+ ],
+ "factor_2_switch_lead_steps": [
+  6,
+  16,
+  6
+ ],
+ "gamma": 0.99,
+ "horizon": 1024,
+ "independence_check": "optimal set and argmax equal across all 3 states of the other factor at every step and own state",
+ "joint_action_order": [
+  [
+   "noop",
+   "noop"
+  ],
+  [
+   "positive",
+   "positive"
+  ],
+  [
+   "positive",
+   "negative"
+  ],
+  [
+   "noop",
+   "positive"
+  ],
+  [
+   "noop",
+   "negative"
+  ],
+  [
+   "negative",
+   "positive"
+  ],
+  [
+   "negative",
+   "negative"
+  ],
+  [
+   "positive",
+   "noop"
+  ],
+  [
+   "negative",
+   "noop"
+  ]
+ ],
+ "period": 256,
+ "provenance": {
+  "experiment": {
+   "commit": "0c4e6c3858831000177c6e2f9e5f59eea13c35ac",
+   "dirty": false
+  },
+  "jax": "0.11.1",
+  "numpy": "2.5.1",
+  "python": "3.13.7"
+ },
+ "reward": "moving",
+ "source_study": "reward_factors_persistent_nuisance_eps02_jax_temp15_ctx32_2026_11",
+ "source_transitions_match_q_table": true,
+ "switch_steps": {
+  "factor_1": [
+   1023
+  ],
+  "factor_2": [
+   250,
+   496,
+   762,
+   1023
+  ]
+ },
+ "tie_gaps": {
+  "largest_tied": 0.0,
+  "smallest_untied": 0.000759
+ },
+ "tie_tolerance": 1e-09
+}

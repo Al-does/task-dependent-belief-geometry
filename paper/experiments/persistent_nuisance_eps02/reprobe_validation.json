@@ -1,0 +1,1 @@
+{"source_commit":"b3db18a1","condition":"variant_3","seed":47,"checkpoint_step":19922944,"checkpoint_sha256":"463a3eec06655d7386c5b3284ef52c9f16e17c3936757d0db48b58400e1f3db8","saved_error":57.29502128497806,"campaign_cpu_error":248.98318055785944,"historical_cpu_error":248.98318055785944,"adapter_historical_absolute_difference":0.0,"gpu_reproduced":false,"cause":"unresolved"}

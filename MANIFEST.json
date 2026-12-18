@@ -1,5 +1,5 @@
 {
- "deep_beliefs_revision": "9302cf24a140846cabb9d4d0690cab4ddaa66f4c",
+ "deep_beliefs_revision": "1e2daae4591b63c5b63b3c4c24313faac19c35ac",
  "excluded_tests": {
   "tests/test_nuisance_within_class.py": "covers an earlier within-class analysis whose source runs are not in this release",
   "tests/test_rocksample_belief_steering_continuation.py": "reads reports of an earlier probe-direction study that is not in this release"
